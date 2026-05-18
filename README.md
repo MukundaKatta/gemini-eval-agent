@@ -3,7 +3,9 @@
 An LLM-evaluation auditor agent built on **Google Cloud Agent Builder (ADK)**,
 **Gemini 2.5**, and the **Arize Phoenix MCP server**.
 
-Open source under Apache 2.0.
+**Live demo:** https://gemini-eval-agent-1029931682737.us-central1.run.app
+**Demo video:** https://youtu.be/3q9SFoMsAhE (1:41)
+**License:** Apache 2.0
 
 ## What it does
 

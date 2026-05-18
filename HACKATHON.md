@@ -52,5 +52,5 @@ phoenix-mcp, streamlit, google-cloud-run, apache-2
 
 ## Try it out
 - Code repo: https://github.com/MukundaKatta/gemini-eval-agent
-- Live demo (Cloud Run): <PASTE_AFTER_DEPLOY>
-- Demo video (YouTube unlisted): <PASTE_AFTER_REC>
+- Live demo (Cloud Run): https://gemini-eval-agent-1029931682737.us-central1.run.app
+- Demo video (YouTube unlisted): https://youtu.be/3q9SFoMsAhE
